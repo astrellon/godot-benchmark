@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bbhbaqrkhbljh"]
+
+[ext_resource type="Script" uid="uid://c7ts7nkk244i4" path="res://benchmark_runner.gd" id="1_ig7tw"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Label" type="Label" parent="."]
+offset_left = 13.0
+offset_top = 17.0
+offset_right = 629.0
+offset_bottom = 301.0
+text = "Test Results:"
+
+[node name="BenchmarkRunner" type="Node2D" parent="." node_paths=PackedStringArray("label")]
+script = ExtResource("1_ig7tw")
+label = NodePath("../Label")
