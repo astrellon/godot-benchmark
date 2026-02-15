@@ -12,5 +12,5 @@ config_version=5
 
 config/name="Benchmark"
 run/main_scene="uid://bbhbaqrkhbljh"
-config/features=PackedStringArray("4.5", "Forward Plus")
+config/features=PackedStringArray("4.5", "Double Precision", "Forward Plus")
 config/icon="res://icon.svg"
